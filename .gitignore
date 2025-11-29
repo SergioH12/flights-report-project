@@ -1,0 +1,6 @@
+target/
+project/target
+.metals/
+.bloop/
+.idea/
+*.class
